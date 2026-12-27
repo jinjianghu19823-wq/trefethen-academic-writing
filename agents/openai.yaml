@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trefethen-academic-writing"
+  short_description: "审阅与改写数学论文，讲清构造、证明和数值证据，守住结论边界"
+  default_prompt: "请用 $trefethen-academic-writing 润色下面的数学论文段落，保留所有假设和符号，另用中文简述关键修改。"
